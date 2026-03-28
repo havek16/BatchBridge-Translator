@@ -1,1 +1,1 @@
-"""Utility helpers for the Distributed Translation System."""
+"""Utility helpers for BatchBridge Translator."""

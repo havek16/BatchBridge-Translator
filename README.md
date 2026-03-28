@@ -1,4 +1,4 @@
-# Distributed Translation System
+# BatchBridge Translator
 
 A high-performance translation pipeline using Python multiprocessing, Parquet batching, and the DeepL API. Processes large datasets in parallel across 16 workers with smart caching to cut API usage by ~87%.
 

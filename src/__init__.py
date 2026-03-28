@@ -1,5 +1,5 @@
 """
-Distributed Translation System
+BatchBridge Translator
 """
 
 __version__ = "1.0.0"

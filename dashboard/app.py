@@ -242,7 +242,7 @@ def _get_demo_analytics() -> pd.DataFrame:
 def render_header():
     st.markdown("""
     <div class="main-header">
-        <h1>Distributed Translation System</h1>
+        <h1>BatchBridge Translator</h1>
         <p>Pipeline analytics &bull; 16 parallel workers &bull; DeepL API &bull; Parquet batching</p>
     </div>
     """, unsafe_allow_html=True)
@@ -689,7 +689,7 @@ def main():
     st.sidebar.markdown("---")
     st.sidebar.markdown("### About")
     st.sidebar.markdown("""
-    **Distributed Translation System**
+    **BatchBridge Translator**
 
     High-performance pipeline processing
     millions of characters using:

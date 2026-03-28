@@ -86,7 +86,7 @@ def cmd_all(args):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Distributed Translation System",
+        description="BatchBridge Translator",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
