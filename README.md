@@ -39,7 +39,7 @@ Streamlit Dashboard (metrics, heatmaps, anomaly detection)
 ## Project structure
 
 ```
-distributed-translation-system/
+batchbridge-translator/
 ├── main.py                 # CLI entry point
 ├── requirements.txt
 ├── .env.example            # env var template
@@ -75,8 +75,8 @@ distributed-translation-system/
 ### Setup
 
 ```bash
-git clone https://github.com/yashn/distributed-translation-system.git
-cd distributed-translation-system
+git clone https://github.com/yashn/batchbridge-translator.git
+cd batchbridge-translator
 
 python -m venv venv
 source venv/bin/activate    # or venv\Scripts\activate on Windows
