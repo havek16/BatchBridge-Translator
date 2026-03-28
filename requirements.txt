@@ -1,0 +1,19 @@
+# Requirements for Distributed Translation System
+# Python 3.9+ required
+# Install: pip install -r requirements.txt
+
+# data processing
+pandas>=2.0.0,<3.0.0
+pyarrow>=14.0.0,<18.0.0
+numpy>=1.24.0,<2.0.0
+
+# translation API
+deepl>=1.16.0,<2.0.0
+requests>=2.31.0,<3.0.0
+
+# dashboard
+streamlit>=1.30.0,<2.0.0
+plotly>=5.18.0,<6.0.0
+
+# env management
+python-dotenv>=1.0.0,<2.0.0
